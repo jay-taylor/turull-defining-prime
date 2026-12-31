@@ -7,6 +7,8 @@ GAP code accompanying the paper
 It carries out the computer calculations used in Section 11 for the groups
 G = ²G₂(3) and G = G₂(3) at the prime p = 3.
 
+This code was written with Claude (Anthropic) and checked by the authors.
+
 ## Files
 
 - `turull-tables.g`: the GAP script
