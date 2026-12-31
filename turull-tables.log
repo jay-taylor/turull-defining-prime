@@ -1,0 +1,51 @@
+GAP 4.15.1
+  [ok] 2G2(3) constructed as a primitive group of degree 28
+
+G = 2G2(3), |G| = 1512, |B| = 54, |U| = 27
+  [ok] B/U is an elementary abelian 2-group
+  [ok] U/[U,U] is elementary abelian of order 9
+   chi(1)  Q_3(chi)       type  degrees of constituents of Ind_U^B(lambda)
+   1       Q_3            W1    [ 1, 1 ]
+   1       Q_3(sqrt(-3))  W1    [ 1, 1 ]
+   1       Q_3(sqrt(-3))  W1    [ 1, 1 ]
+   7       Q_3            W1    [ 1, 1 ]
+   7       Q_3(sqrt(-3))  W1    [ 1, 1 ]
+   7       Q_3(sqrt(-3))  W1    [ 1, 1 ]
+   8       Q_3            W2    [ 2 ]
+   8       Q_3(sqrt(-3))  W1    [ 2 ]
+   8       Q_3(sqrt(-3))  W1    [ 2 ]
+  [ok] [chi] = 0 for all 9 characters in Irr_3'(G)
+  [ok] [psi] = 0 for all 9 characters in Irr_3'(B)
+  fields:  G [ [ "Q_3", 3 ], [ "Q_3(sqrt(-3))", 6 ] ]
+           B [ [ "Q_3", 3 ], [ "Q_3(sqrt(-3))", 6 ] ]
+  [ok] the fields Q_3(chi) and Q_3(psi) agree as multisets
+Turull's conjecture holds for 2G2(3) at p = 3.
+
+  [ok] G2(3) constructed as a simple permutation group
+
+G = G2(3), |G| = 4245696, |B| = 2916, |U| = 729
+  [ok] B/U is an elementary abelian 2-group
+  [ok] U/[U,U] is elementary abelian of order 27
+   chi(1)  Q_3(chi)       type  degrees of constituents of Ind_U^B(lambda)
+   1       Q_3            W1    [ 1, 1, 1, 1 ]
+   14      Q_3            W2    [ 2, 2 ]
+   64      Q_3(sqrt(-3))  W1    [ 4 ]
+   64      Q_3(sqrt(-3))  W1    [ 4 ]
+   91      Q_3            W1    [ 1, 1, 1, 1 ]
+   91      Q_3            W1    [ 1, 1, 1, 1 ]
+   91      Q_3            W2    [ 2, 2 ]
+   104     Q_3            W2    [ 2, 2 ]
+   182     Q_3            W2    [ 2, 2 ]
+   182     Q_3            W2    [ 2, 2 ]
+   448     Q_3            W2    [ 4 ]
+   448     Q_3            W2    [ 4 ]
+   728     Q_3            W2    [ 2, 2 ]
+   728     Q_3            W2    [ 2, 2 ]
+   832     Q_3            W2    [ 4 ]
+  [ok] [chi] = 0 for all 15 characters in Irr_3'(G)
+  [ok] [psi] = 0 for all 15 characters in Irr_3'(B)
+  fields:  G [ [ "Q_3", 13 ], [ "Q_3(sqrt(-3))", 2 ] ]
+           B [ [ "Q_3", 13 ], [ "Q_3(sqrt(-3))", 2 ] ]
+  [ok] the fields Q_3(chi) and Q_3(psi) agree as multisets
+Turull's conjecture holds for G2(3) at p = 3.
+
