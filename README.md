@@ -38,3 +38,7 @@ B as permutation groups, computes their character tables, and checks that:
 
 The paper explains why this proves Turull's conjecture for these groups. The
 script stops with an error if any check fails.
+
+## Licence
+
+Released under the MIT License, see `LICENSE`.
